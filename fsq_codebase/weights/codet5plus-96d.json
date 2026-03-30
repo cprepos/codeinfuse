@@ -1,0 +1,7 @@
+{
+  "encoder": "Salesforce/codet5p-110m-embedding",
+  "fsq_levels": 256,
+  "fsq_dim": 96,
+  "use_layernorm": false,
+  "pooling": "auto"
+}

@@ -1,0 +1,78 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fsq-codebase"
+version = "0.4.1"
+description = "Zero-config codebase indexer with FSQ embeddings for fast semantic code search"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "FSQ Codebase Authors" }
+]
+keywords = ["code-search", "embeddings", "fsq", "codebase", "semantic-search", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+dependencies = [
+    "torch>=2.0.0",
+    "transformers>=4.35.0",
+    "numpy>=1.24.0",
+    "tqdm>=4.65.0",
+    "tree-sitter>=0.23.0",
+    "tree-sitter-python",
+    "tree-sitter-javascript",
+    "tree-sitter-typescript",
+    "tree-sitter-go",
+    "tree-sitter-rust",
+    "tree-sitter-java",
+    "tree-sitter-c",
+    "tree-sitter-cpp",
+    "tree-sitter-ruby",
+    "tree-sitter-php",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "ruff>=0.1.0",
+]
+mcp = [
+    "watchdog>=3.0.0",
+]
+
+[project.scripts]
+fsq-codebase = "fsq_codebase.mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/your-org/fsq-codebase"
+Repository = "https://github.com/your-org/fsq-codebase"
+
+[tool.hatch.build.targets.wheel]
+packages = ["fsq_codebase"]
+artifacts = [
+    "fsq_codebase/weights/*.pt",
+    "fsq_codebase/weights/*.json",
+]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "fsq_codebase/**/*.py",
+    "fsq_codebase/weights/*.pt",
+    "fsq_codebase/weights/*.json",
+    "README.md",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

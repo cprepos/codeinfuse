@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "models": {
+    "codet5plus-96d": {
+      "weights": "codet5plus-96d.pt",
+      "config": "codet5plus-96d.json",
+      "encoder": "Salesforce/codet5p-110m-embedding",
+      "fsq_dim": 96
+    },
+    "unixcoder-96d": {
+      "weights": "unixcoder-96d.pt",
+      "config": "unixcoder-96d.json",
+      "encoder": "microsoft/unixcoder-base",
+      "fsq_dim": 96
+    }
+  }
+}

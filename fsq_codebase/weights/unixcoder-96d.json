@@ -1,0 +1,7 @@
+{
+  "encoder": "microsoft/unixcoder-base",
+  "fsq_levels": 256,
+  "fsq_dim": 96,
+  "use_layernorm": false,
+  "pooling": "cls"
+}

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Model weights and checkpoints
+checkpoints/
+results/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Data and cache
+data/
+cache/
+logs/
+*.index
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
