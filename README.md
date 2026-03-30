@@ -11,9 +11,7 @@ Zero-config codebase indexer with FSQ embeddings for fast semantic code search. 
 
 ## Installation
 
-```bash
-pip install fsq-codebase
-```
+Work in progress. For now you would need to build the model yourself. ANd 
 
 ## Quick Start
 
